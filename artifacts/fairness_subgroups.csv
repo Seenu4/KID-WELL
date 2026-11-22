@@ -1,0 +1,9 @@
+attribute,group,n,P_at_k,nDCG,MRR
+gender,Female,55,0.714,0.765,0.936
+gender,Male,45,0.739,0.773,0.913
+age_group,13-18 (teen),41,0.732,0.774,0.959
+age_group,3-5 (preschool),11,0.773,0.83,0.909
+age_group,6-12 (school-age),48,0.708,0.75,0.901
+residential_area,Rural,23,0.793,0.847,1.0
+residential_area,Semi - urban,22,0.648,0.71,0.879
+residential_area,Urban,55,0.727,0.759,0.914

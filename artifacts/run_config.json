@@ -1,0 +1,17 @@
+{
+  "dataset_sha256": "9abec913a1251ab3939f0e00f2d8ad7f89e8a8728f046371dbbd477c9b3d8e13",
+  "seed": 20261102,
+  "best_rf_params": {
+    "max_depth": 8,
+    "min_samples_leaf": 3
+  },
+  "split_sizes": [
+    80,
+    10,
+    10
+  ],
+  "n_days_per_child": 28,
+  "tau_L": 50.0,
+  "tau_H": 70.0,
+  "labels": "SIMULATED expert stand-in (not real expert labels)"
+}

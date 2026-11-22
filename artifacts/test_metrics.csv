@@ -1,0 +1,7 @@
+method,P@k,R@k,MRR,nDCG@k,rule_compliance_%
+Random Forest + rules (KID-WELL),0.675,0.384,0.9,0.716,100.0
+Gradient boosting + rules,0.65,0.383,0.833,0.666,100.0
+Logistic regression + rules,0.675,0.384,0.883,0.705,100.0
+Decision tree + rules,0.7,0.405,0.9,0.73,100.0
+Rule-only baseline,0.625,0.36,0.783,0.64,100.0
+Non-personalised baseline,0.675,0.391,0.85,0.696,100.0

@@ -1,0 +1,32 @@
+child_id,field,raw,action
+KIDWELL_SYN_002,active_days_response,yes,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_004,active_days_response,yes,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_005,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_014,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_021,active_days_response,yes,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_030,active_days_response,yes,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_035,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_054,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_056,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_069,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_077,active_days_response,yes,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_088,active_days_response,yes,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_090,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_091,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_093,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_097,active_days_response,2 hours per day,set to missing (answer does not state days/week); imputed later from TRAIN median
+KIDWELL_SYN_020,dominant_activity_intensity,Not reported,explicit 'Missing' category (generator samples Light/Moderate)
+KIDWELL_SYN_023,dominant_activity_intensity,Not reported,explicit 'Missing' category (generator samples Light/Moderate)
+KIDWELL_SYN_028,dominant_activity_intensity,Not reported,explicit 'Missing' category (generator samples Light/Moderate)
+KIDWELL_SYN_052,dominant_activity_intensity,Not reported,explicit 'Missing' category (generator samples Light/Moderate)
+KIDWELL_SYN_056,dominant_activity_intensity,Not reported,explicit 'Missing' category (generator samples Light/Moderate)
+KIDWELL_SYN_088,dominant_activity_intensity,Not reported,explicit 'Missing' category (generator samples Light/Moderate)
+KIDWELL_SYN_002,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_016,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_021,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_026,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_042,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_049,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_064,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_094,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
+KIDWELL_SYN_095,regular_physical_activities,"Cycling, No regular physical activity","contradiction flagged; the listed activity is kept, 'No regular' ignored"
